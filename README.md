@@ -20,7 +20,7 @@ PolarisRay turns hard-to-search public datasets into MCP servers your AI assista
 | [`/maude`](https://mcp.polarisray.com/maude) | FDA device adverse-event reports (MAUDE) |
 | [`/faers`](https://mcp.polarisray.com/faers) | FDA drug adverse-event cases (FAERS) — also included in federated |
 | [`/recalls`](https://mcp.polarisray.com/recalls) | FDA enforcement / recall reports |
-| [`/clinical_trials`](https://mcp.polarisray.com/clinical_trials) | ClinicalTrials.gov (via CTTI AACT) |
+| [`/clinical_trials`](https://mcp.polarisray.com/clinical_trials) | ClinicalTrials.gov (official API, NLM) |
 | [`/clinical_trials_intl`](https://mcp.polarisray.com/clinical_trials_intl) | Global trial registries: trials registered outside ClinicalTrials.gov (China, India, Japan, the EU and more) — beta |
 | [`/dailymed`](https://mcp.polarisray.com/dailymed) | NLM DailyMed labels |
 | [`/spl`](https://mcp.polarisray.com/spl) | openFDA Structured Product Labels |
@@ -157,7 +157,7 @@ More detail: [Legal](https://polarisray.com/legal) · [About](https://polarisray
 Underlying datasets, as documented on each source page:
 
 - **U.S. Food and Drug Administration** — MAUDE, FAERS, Enforcement Reports (recalls), openFDA SPL, Orange Book, Purple Book, warning letters
-- **U.S. National Institutes of Health** — ClinicalTrials.gov (via CTTI AACT), DailyMed (NLM), PubChem (NCBI)
+- **U.S. National Institutes of Health** — ClinicalTrials.gov (NLM), DailyMed (NLM), PubChem (NCBI)
 - **CMS** (Medicare / Medicaid spending, NADAC, Open Payments) and **SEC EDGAR** — used by Analytics
 - **EMBL-EBI ChEMBL** — CC BY-SA 3.0
 - **RCSB PDB** — CC0
